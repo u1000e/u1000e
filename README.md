@@ -1,4 +1,4 @@
-## Hi there 👋
+## 수업합시다~
 
 <!--
 **u1000e/u1000e** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
