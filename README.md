@@ -1,4 +1,13 @@
-## 수업합시다~
+### 이승철
+
+기술교육 기획 · 운영 · 강의 · 7년
+개발자 양성과정 커리큘럼 설계, AI 실무 교육 편성, 학습 도구 개발
+
+**PortfolioBuilder** — 교육생 포트폴리오 작성 · AI 자동 피드백 도구
+Spring Boot · RDS PostgreSQL · S3/CloudFront · Spring AI
+프로그램 저작권 등록 (C-2026-029550)
+
+수업용 저장소가 다수 있습니다.
 
 <!--
 **u1000e/u1000e** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
